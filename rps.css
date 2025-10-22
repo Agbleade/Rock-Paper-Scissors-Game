@@ -1,0 +1,71 @@
+* {
+  margin:0;
+  box-sizing:border-box;
+  border:0;
+  
+
+}
+
+body {
+  background: linear-gradient(270deg,green, yellow);
+}
+
+#buttons {
+  
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  
+
+
+}
+
+button {
+  margin-top:35px;
+  margin-right:25px;
+  width:90px;
+  height:90px;
+  background-color: aquamarine;
+  border-radius:25px;
+  font-weight:bolder;
+  margin-bottom:30px;
+}
+
+img {
+  width: 60px;
+  border:transparent;
+  border-radius:25px;
+}
+
+#etext {
+  display:flex;
+  justify-content:center;
+  font-size: larger;
+  font-style: italic;
+}
+
+#smiley {
+  margin-left:10px;
+  margin-top:10px;
+}
+
+span {
+  display:flex;
+  justify-content:center;
+  font-size:30px;
+  color:rgb(33, 4, 255);
+  font-weight: bolder;
+  
+}
+
+#list {
+  margin-top:15px;
+  margin-right:15px;
+  font-size:15px;
+}
+
+#list li {
+  margin-bottom:1px;
+  color:rgb(64, 0, 255);
+  font-size:larger;
+}
